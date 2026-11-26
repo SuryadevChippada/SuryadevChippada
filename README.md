@@ -1,28 +1,21 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Suryadev Chippada: Computer Science at TU Darmstadt. Cybersecurity, software engineering and AI. Build. Break. Secure.">
+</p>
 
-# Suryadev Chippada
+<p align="center">
+  <img src="assets/badges/python.svg" alt="Python">
+  <img src="assets/badges/c.svg" alt="C">
+  <img src="assets/badges/cpp.svg" alt="C++">
+  <img src="assets/badges/linux.svg" alt="Linux">
+  <img src="assets/badges/git.svg" alt="Git">
+</p>
 
-Computer Science @ TU Darmstadt · Cybersecurity · Software Engineering · AI
+<img src="assets/divider.svg" width="100%" alt="">
 
-</div>
+<p align="center">
+  <a href="https://github.com/SuryadevChippada/Cybersecurity-Journey"><img src="assets/badges/cybersecurity-journey.svg" alt="Cybersecurity Journey"></a>
+  <a href="https://suryadev-portfolio.vercel.app/"><img src="assets/badges/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/suryadev-chippada"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
+</p>
 
-```text
-❯ whoami
-focus     : offensive & defensive security
-learning  : cybersecurity-journey
-motto     : build. break. secure.
-```
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-282828?style=flat-square&logo=python&logoColor=FABD2F)
-![C](https://img.shields.io/badge/C-282828?style=flat-square&logo=c&logoColor=83A598)
-![C++](https://img.shields.io/badge/C++-282828?style=flat-square&logo=cplusplus&logoColor=D3869B)
-![Linux](https://img.shields.io/badge/Linux-282828?style=flat-square&logo=linux&logoColor=FE8019)
-![Git](https://img.shields.io/badge/Git-282828?style=flat-square&logo=git&logoColor=FB4934)
-
-[Cybersecurity Journey](https://github.com/SuryadevChippada/Cybersecurity-Journey) · [Portfolio](https://suryadev-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/suryadev-chippada)
-
-*Understand the system. Secure the system.*
-
-</div>
+<p align="center"><sub><i>Understand the system. Secure the system.</i></sub></p>
